@@ -1,0 +1,54 @@
+@import "colors.css"; 
+
+* {
+    all: unset;
+    font-family: "Rubik", "JetBrainsMonoNL Nerd Font", "Symbols Nerd Font Mono", monospace;
+}
+
+tooltip {
+    background-color : @bg1;
+    color: @fg;
+    padding: 10px;
+    border-radius: 99px
+}
+
+.modules-center{
+    background-color: @bg1;
+    padding: 2px 12px;
+    border-radius: 99px;
+    letter-spacing: -0.5px;
+}
+
+#clock {
+    font-weight: 500;
+}
+
+#workspaces {
+    background-color: @bg2;
+    padding: 2px 4px;
+    margin: 2px 0;
+    border-radius: 99px;
+}
+
+#workspaces button {
+    background-color: @bg3;
+    padding: 2px 4px;
+    border-radius: 99px;
+    margin: 0 2px;
+    transition: all 300ms ease-in-out;
+    min-width: 7px;
+}
+
+#workspaces button.empty{
+    color: @grey0;
+}
+
+#workspaces button.active {
+    background-color: @green;
+    color: @bg1;
+    min-width: 1.5rem;
+    font-weight: 500;
+    transition: none;
+}
+
+
